@@ -1,4 +1,3 @@
-// Module 3 Discussion
 // I used the Stock class from Classes.txt and added an enum from Enums.txt
 
 using System;

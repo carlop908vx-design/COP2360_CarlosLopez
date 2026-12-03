@@ -1,0 +1,15 @@
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\ContractorProject.exe
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\ContractorProject.deps.json
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\ContractorProject.runtimeconfig.json
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\ContractorProject.dll
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\ContractorProject.pdb
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.AssemblyInfoInputs.cache
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.AssemblyInfo.cs
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.csproj.CoreCompileInputs.cache
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.sourcelink.json
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.dll
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\refint\ContractorProject.dll
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.pdb
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ContractorProject.genruntimeconfig.cache
+c:\Users\vex\Desktop\cs\project final\obj\Release\net8.0\ref\ContractorProject.dll

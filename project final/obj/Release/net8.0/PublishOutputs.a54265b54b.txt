@@ -1,0 +1,5 @@
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\publish\ContractorProject.exe
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\publish\ContractorProject.dll
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\publish\ContractorProject.deps.json
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\publish\ContractorProject.runtimeconfig.json
+c:\Users\vex\Desktop\cs\project final\bin\Release\net8.0\publish\ContractorProject.pdb
